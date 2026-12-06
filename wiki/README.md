@@ -18,6 +18,7 @@ The company is assumed to be based in the UAE.
 | [8. Briefing for market research](08-researcher-brief.md) | Standalone brief: the product, the pains, the segments and the packaging, with each figure tagged as a decision, a model assumption or an estimate |
 | [9. GPU cloud provider value research](09-gpu-cloud-provider-value-research.md) | 17 GPU/infra providers for self-host: AUP, H100 pricing, privacy posture, Primary/Secondary/Overflow/Avoid fit (15 Nov 2026) |
 | [10. Provider value offering comparison](10-provider-value-offering.md) | Full value-offering matrix for every listed private/uncensored and GPU host (15 Nov 2026) |
+| [11. Model licences](11-model-licenses.md) | MIT, Apache-2.0, modified MIT, and custom vendor licences — implications for hosting and product shape |
 
 ## Competitor research
 
