@@ -31,6 +31,7 @@ The company is assumed to be based in the UAE.
 | [Venice.ai competitor analysis](competitor-research/venice-ai.md) | Earlier pass (28 Oct 2026): customer acquisition, adult-content exclusions, "VPN for AI" landscape, developer vs consumer revenue split and clean addressable market for PureVPN |
 | [Agent37 competitor analysis](competitor-research/agent37.md) | Agent sandbox and hosted-harness platform: product, pricing, privacy and content terms, threat to our agent mode, and its potential as a sandbox supplier |
 | [Clean private assistants](competitor-research/clean-private-assistants.md) | Feature comparison of ExpressAI, Proton Lumo, Duck.ai and Brave Leo (privacy architecture, models, pricing, capabilities). Interactive: [canvas](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/dd669d8c-f469-4218-8b1d-81cc2bd1c24f) |
+| [Cloaked and competitors](competitor-research/cloaked-and-competitors.md) | Cloaked vs Aura, IronVest/Ivy, Incogni, DeleteMe, Optery, plus Nord and ExpressVPN suite overlap. Interactive: [canvas](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/4e85656c-5320-4007-a49c-341217fcbfb8) |
 | [PureVPN vs ExpressVPN vs Proton vs Nord vs Surfshark](competitor-research/vpn-package-comparison.md) | Product tiers, annual pricing (+ renewals), suite features and private-AI attach comparison |
 
 Interactive view of the VPN package comparison:
@@ -50,6 +51,10 @@ A separate, wider question: how PureVPN could grow its customer base ten-fold th
 | [5. Sizing model, 10x arithmetic and scenarios](growth-research/05-sizing-model-and-scenarios.md) | What 10x requires, comparisons with the leaders, four scenario paths and sensitivities |
 | [6. Validation plan, internal data requests and risks](growth-research/06-validation-and-risks.md) | Cheapest experiments with thresholds, 20 internal data requests, and the case against the recommendation |
 | [7. Sources and method](growth-research/07-sources.md) | Every source by topic, tools that were and were not available, and claims resting on weak evidence |
+=======
+| [Venice.ai competitor analysis](competitor-research/venice-ai.md) | Venice's customer acquisition, adult-content exclusions, "VPN for AI" landscape, developer vs consumer revenue split and clean addressable market for PureVPN |
+| [Cloaked and competitors](competitor-research/cloaked-and-competitors.md) | Cloaked vs Aura, IronVest/Ivy, Incogni, DeleteMe, Optery, plus Nord and ExpressVPN suite overlap. Interactive: [canvas](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/4e85656c-5320-4007-a49c-341217fcbfb8) |
+>>>>>>> 4854252 (Add Cloaked vs competitors feature comparison)
 
 ## Interactive model
 
