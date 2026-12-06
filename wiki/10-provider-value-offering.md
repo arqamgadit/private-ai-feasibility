@@ -2,7 +2,7 @@
 
 [Back to wiki home](README.md)
 
-Full comparison of every provider on the evaluation list, checked **15 November 2026**. Companion pages: short cost/AUP table in [page 4](04-provider-comparison.md); deep GPU IaaS detail in [page 9](09-gpu-cloud-provider-value-research.md). Interactive filterable matrix: [Private AI provider value offering](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/51ed0eb0-5eaf-491e-819c-e0f54a868022).
+Full comparison of every provider on the evaluation list, checked **15 November 2026**. Companion pages: short cost/AUP table in [page 4](04-provider-comparison.md); deep GPU IaaS detail in [page 9](09-gpu-cloud-provider-value-research.md). Interactive filterable matrix: [Private AI provider value offering](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/51ed0eb0-5eaf-491e-819c-e0f54a868022). Consumer **chat product** rivals (including Tinfoil, Privatemode, NEAR AI as products, not only suppliers) are in the [17-product deep dive](competitor-research/private-ai-chats-deep-dive.md) (3 Dec 2026).
 
 **How to read “uncensored” here:** our product wants **low refusals on lawful topics** and blocks sexual content ([page 5](05-content-policy-and-trust-safety.md)). Provider AUPs that ban pornography still fit us; they only become a problem if enforcement treats frank lawful text as “obscene.” Venice-style NSFW marketing is treated as a **competitor pattern to avoid**, not a requirement.
 

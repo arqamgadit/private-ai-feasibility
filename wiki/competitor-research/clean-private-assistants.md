@@ -6,6 +6,8 @@ Feature comparison of the four clean private consumer assistants named in [page 
 
 Interactive version: [Private AI feature comparison](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/dd669d8c-f469-4218-8b1d-81cc2bd1c24f).
 
+**Wider landscape (3 Dec 2026).** The PureSquare [17-product private AI chats deep dive](private-ai-chats-deep-dive.md) covers Lumo and Duck.ai in more depth (who can read prompts, feature coverage, pricing, profiles) plus Confer, Tinfoil, Maple, Privatemode, NEAR AI, Venice, NanoGPT and others. **ExpressAI and Brave Leo are not in that set** — keep this page for the VPN-suite and browser-distribution angles.
+
 ## The binding difference
 
 Who can read the prompt **while the model is running**:

@@ -4,6 +4,8 @@
 
 **Research date:** 16 November 2026 (Asia/Dubai).
 
+Updated privacy/claim read for Venice among 16 peers: [17-product deep dive (3 Dec 2026)](private-ai-chats-deep-dive.md) (self-hosted claim withdrawn; default Private still contractual).
+
 A company teardown of Venice AI, plus the growth tactics PureVPN could copy. Includes a sourced read on who Venice sells to, a competition analysis, and an inventory of adult and uncensored marketing surfaces. Contractual no-training privacy is not unique among inference hosts such as Crusoe, but Venice's uncensored consumer product, TEE and E2EE modes, and multimodal bundle are. Estimates are labeled. Research as of 16 November 2026, Asia/Dubai.
 
 > **The lesson for PureVPN** Venice reached profitability and a $1 billion valuation by making no-logs the product, not a footnote, then closing the feature gap with ChatGPT. The crypto token helped distribution, but the CEO told TechCrunch only about 8% of users pay with crypto. The copyable moves are positioning, founder-led distribution, tight freemium, and a privacy-AI bundle — not launching a token.
