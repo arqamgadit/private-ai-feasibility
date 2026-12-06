@@ -25,6 +25,7 @@ The company is assumed to be based in the UAE.
 
 | Document | What it covers |
 |---|---|
+| [Private AI chats deep dive (17 products)](competitor-research/private-ai-chats-deep-dive.md) | PureSquare product-team comparison as of **3 Dec 2026**: five privacy groups, who can read chats, recommendations for a new entrant. Source [PDF](competitor-research/sources/Private-AI-competitors-deep-dive-2026-12-03.pdf). Satellites: [privacy](competitor-research/private-ai-chats-privacy.md), [features](competitor-research/private-ai-chats-features.md), [pricing](competitor-research/private-ai-chats-pricing.md), [profiles](competitor-research/private-ai-chats-profiles.md) |
 | [Venice AI teardown and growth playbook](competitor-research/venice-ai-teardown.md) | Full company teardown (16 Nov 2026): revenue mix, who Venice sells to, Crusoe/Together/DeepInfra competition, adult marketing inventory, growth playbook, PureVPN takeaways |
 | [Proton Lumo teardown and growth playbook](competitor-research/proton-lumo-teardown.md) | Proton Lumo suite bundling, privacy architecture, monetization, AI Paper Trail, Lumo vs Venice, PureVPN implications (16 Nov 2026) |
 | [Discussion notes (16 Nov 2026)](competitor-research/discussion-notes-2026-11-16.md) | OpenRouter role, API vs subscription revenue quality, Venice vs Crusoe summary, AI Paper Trail explainer |
@@ -67,6 +68,7 @@ Provider value offerings across confidential AI, open APIs, frontier ZDR and GPU
 ## Status and caveats
 
 - Prices and provider policies: short tables refreshed **15 November 2026** ([pages 4](04-provider-comparison.md), [9](09-gpu-cloud-provider-value-research.md), [10](10-provider-value-offering.md)). Both change often, so re-check before signing contracts.
+- Private AI chat competitor landscape: PureSquare 17-product deep dive dated **3 December 2026** ([hub](competitor-research/private-ai-chats-deep-dive.md), [source PDF](competitor-research/sources/Private-AI-competitors-deep-dive-2026-12-03.pdf)). Hands-on product tests were not part of that research.
 - Interactive provider value matrix: [Private AI provider value offering](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/51ed0eb0-5eaf-491e-819c-e0f54a868022).
 - Financial assumptions are planning estimates. [Page 7](07-market-research.md) replaces the market-size guess with sourced ranges: about $40–80M of clean consumer private AI today, planned at about 40% a year. Conversion, churn and the PureVPN attach rate are still unmeasured. Validate those, plus payment fees and token costs, before showing the model to investors.
 - The [growth research](growth-research/00-main-report.md) estimates PureVPN's paying base at about 0.6 million (range 0.3 to 1.2 million), below the roughly 1 million assumed on [page 7](07-market-research.md). The attach-rate revenue there should be read 40% lower until PureVPN's own figure is known.

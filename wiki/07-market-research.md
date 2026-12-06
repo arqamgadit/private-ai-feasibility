@@ -131,6 +131,8 @@ ChatGPT, Gemini, Claude, Copilot, Grok, Perplexity, Meta AI, DeepSeek. Quality b
 
 Full feature matrix for Lumo, Duck.ai, Leo and ExpressAI: [clean private assistants note](competitor-research/clean-private-assistants.md) and the [comparison canvas](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/dd669d8c-f469-4218-8b1d-81cc2bd1c24f) (24 Nov 2026).
 
+**Seventeen-product privacy deep dive (3 Dec 2026).** PureSquare compared Venice, Lumo, Duck.ai and fourteen others on who can actually read chats, feature coverage, pricing and messaging: [private AI chats deep dive](competitor-research/private-ai-chats-deep-dive.md). It adds the verifiable sealed-hardware set (Confer, Tinfoil, Maple, Privatemode, NEAR AI), hybrid aggregators (NanoGPT), and anonymizing relays (Kagi, DreamFort, Bearly, Secret Chat, Ask Safely), and ranks claim quality. ExpressAI and Brave Leo are outside that set. Main finding for packaging: **no competitor combines verifiable TEE processing, native apps on every major platform, a mass-market brand and a VPN bundle**; Duck.ai is still the only AI product bundled with a VPN among the 17.
+
 Smaller names using the "VPN for AI" phrase (Discrezo, Shield, AnonRouter, Antseed, Open Anonymity) had no scale in the October scan. Norton and Bitdefender use it for **agent network connections**, which hide the agent's IP and do not hide the prompt.
 
 ### Local and on-device (a habit, not a bill)

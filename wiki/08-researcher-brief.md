@@ -60,6 +60,8 @@ The one disclosed exception: if an uploaded image matches a database of **known*
 
 These are the capabilities. Section 4 is how they are packaged into paid plans. Several capabilities do not exist at launch. The month column is a **model assumption**, not a committed roadmap, but it is the only sequence the plan uses.
 
+For a competitive feature inventory (baseline, rare differentiators, and gaps versus ChatGPT/Claude/Gemini), see the PureSquare [17-product feature matrix](competitor-research/private-ai-chats-features.md) (3 Dec 2026). That list is research, not a decision to ship every row.
+
 | Capability | What the user gets | When it exists in the plan | What "private" means for this capability |
 |---|---|---|---|
 | Text chat | Open-weight models. Low refusal on lawful topics. History in the browser. | Public launch, month 5, on Free and Pro | Depends on the mode label. Default is Private. |

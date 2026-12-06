@@ -4,6 +4,8 @@
 
 **Research date:** 16 November 2026 (Asia/Dubai).
 
+Peer privacy comparison including Lumo (apps-only OSS, not E2EE, TEE promised later): [17-product deep dive (3 Dec 2026)](private-ai-chats-deep-dive.md).
+
 A sourced teardown of Proton's privacy AI assistant, how it is monetized inside the Proton suite, and what PureVPN should copy or avoid. Lumo is a consumer and business product, not a developer API business. Estimates are labeled. Research as of 16 November 2026, Asia/Dubai.
 
 > **The lesson for PureVPN** Lumo is not a Venice-style standalone AI company. It is a privacy-suite feature designed to raise switching costs and ARPU inside Proton, which already competes with PureVPN on VPN. The copyable moves are the bundle design, honest privacy architecture, and cross-sell to an existing base. Buying or partnering with Proton is not realistic. Building a weak assistant would hurt the brand more than having none.
