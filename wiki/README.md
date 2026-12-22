@@ -20,6 +20,7 @@ The company is assumed to be based in the UAE.
 | [10. Provider value offering comparison](10-provider-value-offering.md) | Full value-offering matrix for every listed private/uncensored and GPU host (15 Nov 2026) |
 | [11. Model licences](11-model-licenses.md) | MIT, Apache-2.0, modified MIT, and custom vendor licences — implications for hosting and product shape |
 | [12. GPU vendor terms: uncensored content and privacy](12-vendor-terms-content-and-privacy.md) | For the 19 GPU vendors in the hosted infra cost spreadsheet: whether their terms allow uncensored content and no-logs hosting |
+| [13. Jurisdiction capability chart](13-jurisdiction-capability-chart.md) | Registration and hosting matrix by location: retention, adult content, CSAM, access, GPU/TEE and verdicts (22 Dec 2026). Interactive: [canvas](https://cursor.com/canvas/store-6d9201ae-7bc3-4f73-868f-a4721e776fc1/3d1d99e4-dec0-4c6e-8625-0c7fa905861e) |
 
 ## Competitor research
 
